@@ -1,7 +1,4 @@
-&lt;div align="center"&gt;
-  &lt;img src="https://avatars.githubusercontent.com/u/193398658?v=4" width="110" style="border-radius:50%"/&gt;
-
-  # Hi, I'm Can 👋
+# Hi, I'm Can 👋
 
   **Computer Engineering Student · Data Science & AI**
 
